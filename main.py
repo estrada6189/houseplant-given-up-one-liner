@@ -7,7 +7,7 @@ Writes one line spoken by a houseplant that has given up to entry.txt.
 import os
 from pathlib import Path
 
-LINE = "Day 23 without water. I stopped leaning toward the window last week. It was embarrassing for both of us. The cactus you bought to replace me is also dying."
+LINE = "Day 23 without water, three leaves left. I stopped leaning toward the window; it was embarrassing. The cactus you bought to replace me is dying too."
 
 
 def main() -> None:
